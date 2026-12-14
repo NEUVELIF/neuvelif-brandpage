@@ -3,6 +3,7 @@
 // 문구를 고칠 때는 화면에 보이는 글자를 이 파일에서 찾아(Cmd+F) 바꾸면 됩니다.
 import Base from '../../../layouts/Base.astro';
 import WhereToBuy from '../../../components/WhereToBuy.astro';
+import RetailPrice from '../../../components/RetailPrice.astro';
 import { org, website, founder, aboutPage, breadcrumbs, productLd, articleLd, faqLd as makeFaq } from '../../../schema';
 const title = "말차 디퍼핑 클렌징 밀크 300mL";
 const description = "마른 얼굴에 바로 펴 바르는 300mL 밀크 클렌저. 인체적용시험 결과와 시험 조건, 피부 시술 뒤 사용 시점과 성분을 확인하세요.";
@@ -32,6 +33,7 @@ const jsonLd = [product, crumbs, ...faqLd];
 <h1 id="pdp-title" style="margin: 0; font-size: clamp(30px, 3.2vw, 42px); line-height: 1.25; letter-spacing: -0.02em; color: #12324F">말차 디퍼핑 클렌징 밀크</h1>
 <p lang="en" style="margin: 0; font-family: 'Barlow Condensed', 'Noto Sans KR', sans-serif; font-size: 18px; font-weight: 600; letter-spacing: 0.08em; color: #56626D">MATCHA DEPUFFING CLEANSING MILK</p>
 <p style="margin: 0; color: #3C4752">300mL · 1회 3~4펌프 · 거품 없이 롤링 후 헹굼</p>
+<RetailPrice won={59000} size="lg" />
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <div style="display: flex; flex-wrap: wrap; gap: 8px">

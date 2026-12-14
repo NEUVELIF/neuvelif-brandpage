@@ -1,0 +1,14 @@
+---
+// 소비자가격 — 한국어 페이지에만 보입니다.
+interface Props { won: number; size?: 'lg' | 'md' }
+const { won, size = 'md' } = Astro.props;
+const p = Astro.url.pathname;
+const show = !(p.startsWith('/en/') || p.startsWith('/ja/'));
+const big = size === 'lg';
+---
+{show && (
+<p style={`margin: ${big ? '6px' : '2px'} 0 0; display: flex; align-items: baseline; gap: 8px; color: #3C4752; font-size: ${big ? '15px' : '14px'}`}>
+<span>Retail price</span>
+<span style={`font-size: ${big ? '24px' : '20px'}; font-weight: 700; color: #12324F; font-variant-numeric: tabular-nums`}>{won.toLocaleString('ko-KR')}KRW</span>
+</p>
+)}
