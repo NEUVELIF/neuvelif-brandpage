@@ -1273,3 +1273,4 @@
 ## src/pages/products/matcha-depuffing-cleansing-milk/index.astro	2026 하반기 화해 어워드 클렌징 로션/크림 부문 베스트 신제품 1위
 ## src/components/RetailPrice.astro	소비자가격
 ## src/components/RetailPrice.astro	원
+## src/components/RetailPrice.astro	한국 소비자가격을 2026년 12월 환율로 환산한 금액입니다.
